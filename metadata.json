@@ -1,0 +1,6 @@
+{
+  "name": "DEATH 100",
+  "description": "DON'T BE THE 100TH. 100回目のタップで敗北する飲み会向けパーティーゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
